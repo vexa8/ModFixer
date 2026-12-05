@@ -175,8 +175,10 @@ h3{font-size:20px}
     .then(rel=>{
       let n=0;
       for(const r of rel)for(const a of (r.assets||[]))if(a.name==='ModFixer_Setup.exe')n+=a.download_count||0;
-      if(n<1)return;
-      const t=n.toLocaleString('ar-SA');
+      // Faisal: 20 real people had it on Dec 6 2026, when the Setup count was 64. Shown = 20 + downloads since then.
+      const BASE_PEOPLE=20,BASE_COUNT=64;
+      const p=BASE_PEOPLE+Math.max(0,n-BASE_COUNT);
+      const t=p.toLocaleString('ar-SA');
       document.querySelectorAll('.dln').forEach(e=>e.textContent=t);
       document.querySelectorAll('.dlc').forEach(e=>e.hidden=false);
     }).catch(()=>{});
