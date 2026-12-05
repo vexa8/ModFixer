@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ModFixer</title>
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a program's own home page, plain and friendly for players coming from TikTok
+   IDEA: the program window itself: its dark ground, dashed purple drop zone and purple buttons
+   PICTURE: the real ModFixer window after a fix, with its three buttons
+   COLOUR: the app's own night ground, its purple buttons, lavender from the logo
+   TYPE: IBM Plex Sans Arabic
+   LAYOUT: title and download beside the window on a laptop; title, window, button on a phone */
+:root{color-scheme:dark;--bg:#12121a;--panel:#1b1b26;--line:#2d2b3d;--ink:#ecebf5;--mute:#a7a4bd;--pur:#7b4fe0;--pur2:#9d7bff;--lav:#c9b6ff;--ok:#5ad19a;--warn:#ffcf6b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--lav)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+h1,h2,h3{line-height:1.25;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:20px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:12px 26px;border-radius:10px;background:var(--pur);color:#fff;font-weight:700;font-size:18px;text-decoration:none;border:0}
+.btn:hover{background:#6a3fd0}.btn:focus-visible{outline:3px solid var(--lav);outline-offset:3px}
+.shot{border-radius:10px;border:1px solid var(--line);background:#0d0d13;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:rgba(18,18,26,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:20px}
+.brand img{width:38px;height:38px}
+.brand small{font-weight:400;font-style:italic;color:var(--mute);font-size:14px}
+.top nav{display:flex;gap:18px;margin-inline-start:auto;flex-wrap:wrap}
+.top nav a{color:var(--mute);text-decoration:none;font-size:16px;padding:8px 0}
+.top nav a:hover{color:var(--ink)}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><img src="img/logo.png" alt="">ModFixer <small>By Vexa</small></a>
+  <nav><a href="#install">التحميل والتثبيت</a><a href="#use">طريقة الاستخدام</a><a href="#notes">قبل ما تبدأ</a></nav>
+</div></header>
+
+<style>
+.hero{background:radial-gradient(900px 500px at 80% 10%,rgba(123,79,224,.25),transparent 70%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .logo{width:96px;height:96px;margin-bottom:18px}
+.hero h1{font-size:clamp(34px,4.6vw,54px)}
+.hero p.lead{color:var(--mute);font-size:19px;margin:16px 0 26px;max-width:34em}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;color:var(--mute);font-size:15px;padding:0;list-style:none}
+.facts li::before{content:"✓ ";color:var(--ok)}
+.pc{margin-top:18px;padding:12px 14px;border:1px dashed var(--pur2);border-radius:10px;font-size:15px;color:var(--lav);max-width:34em}
+.dlc{margin:12px 0 0;font-size:16px;color:var(--ink)}.dlc b{color:var(--lav);font-size:20px}
+.alt{display:block;margin-top:12px;font-size:15px;color:var(--mute)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .pic{order:2}.hero .cta{order:3}}
+</style>
+<section class="band hero" id="top"><div class="wrap">
+  <div class="txt">
+    <img class="logo" src="img/logo.png" alt="شعار ModFixer">
+    <h1>صلّح مودات مارفل رايفلز القديمة بضغطة</h1>
+    <p class="lead">مود قديم وقف بعد تحديث اللعبة؟ اسحبه على ModFixer، والبرنامج يصلّحه على نسخة اللعبة الحالية، وبعدها تثبّته في مجلد ~mods بزر واحد.</p>
+    <div class="cta">
+      <a class="btn" href="https://github.com/vexa8/ModFixer/releases/latest/download/ModFixer_Setup.exe">⬇ حمّل ModFixer</a>
+      <p class="dlc" hidden>حمّله <b class="dln"></b> شخص</p>
+      <a class="alt" href="https://github.com/vexa8/ModFixer/releases/latest">أو افتح صفحة الإصدارات على GitHub</a>
+      <ul class="facts"><li>مجاني</li><li>عربي وإنجليزي</li><li>للكمبيوتر (ويندوز)</li></ul>
+      <div class="pc">فاتح من الجوال؟ البرنامج للكمبيوتر بس. افتح نفس الرابط من جهازك وحمّله من هناك.</div>
+    </div>
+  </div>
+  <div class="pic"><img class="shot" src="img/result.png" width="836" height="509" alt="نافذة ModFixer بعد تصليح مود، وفيها أزرار افتح المجلد وافتح مجلد ~mods وثبّت في ~mods"></div>
+</div></section>
+
+<style>
+.steps{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:22px}
+.step{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(18px,3vw,40px);align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.4vw,28px)}
+.num{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--pur);color:#fff;font-weight:700;margin-bottom:10px}
+.step p{margin:8px 0 0;color:var(--mute)}
+.step b{color:var(--ink)}
+.step .ph{display:flex;justify-content:center}
+.step .ph img{max-height:420px;width:auto}
+.tip{margin-top:10px;padding:10px 12px;border-radius:8px;background:rgba(255,207,107,.08);border:1px solid rgba(255,207,107,.35);color:var(--warn);font-size:15px}
+.sec-lead{color:var(--mute);margin:10px 0 0;max-width:44em}
+.step.one{grid-template-columns:minmax(0,1fr)}
+@media(max-width:760px){.step{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="install"><div class="wrap">
+  <h2>التحميل والتثبيت</h2>
+  <p class="sec-lead">الصور تحت من البرنامج نفسه، بدون أي تعديل.</p>
+  <ol class="steps">
+    <li class="step one"><div><span class="num">1</span><h3>حمّل ملف التثبيت</h3>
+      <p>اضغط <b>حمّل ModFixer</b> فوق، وبينزل لك ملف اسمه <b>ModFixer_Setup.exe</b>. افتحه بعد ما يخلص التحميل.</p>
+      <div class="tip">البرنامج ما عليه توقيع رقمي مدفوع، فممكن المتصفح أو ويندوز يحذّرك. في المتصفح اختر <b>Keep</b> (الاحتفاظ). ولو طلعت شاشة ويندوز الزرقاء اضغط <b>More info</b> وبعدها <b>Run anyway</b>.</div></div>
+      </li>
+    <li class="step"><div><span class="num">2</span><h3>اختر اللغة</h3>
+      <p>أول نافذة تسألك عن لغة التثبيت. اختر <b>العربية</b> واضغط <b>حسناً</b>.</p></div>
+      <div class="ph"><img class="shot" src="img/s0.png" width="372" height="179" alt="نافذة اختيار لغة معالج التثبيت"></div></li>
+    <li class="step"><div><span class="num">3</span><h3>اختصار سطح المكتب</h3>
+      <p>خل خيار <b>إنشاء اختصار في سطح المكتب</b> مفعّل عشان تلقى البرنامج بسهولة، واضغط <b>التالي</b>.</p></div>
+      <div class="ph"><img class="shot" src="img/s1.png" width="612" height="471" alt="صفحة المهام الإضافية وفيها إنشاء اختصار في سطح المكتب"></div></li>
+    <li class="step"><div><span class="num">4</span><h3>اضغط تثبيت</h3>
+      <p>في صفحة <b>جاهز للتثبيت</b> اضغط <b>تثبيت</b>. ما يحتاج صلاحيات المدير.</p></div>
+      <div class="ph"><img class="shot" src="img/s2.png" width="612" height="471" alt="صفحة جاهز للتثبيت وزر تثبيت"></div></li>
+    <li class="step"><div><span class="num">5</span><h3>إنهاء وتشغيل</h3>
+      <p>خل <b>تشغيل ModFixer</b> مفعّل واضغط <b>إنهاء</b>، والبرنامج يفتح على طول.</p></div>
+      <div class="ph"><img class="shot" src="img/s3.png" width="612" height="471" alt="صفحة إنهاء معالج تثبيت ModFixer مع خيار تشغيل ModFixer"></div></li>
+  </ol>
+</div></section>
+
+<section class="band" id="use" style="background:#161621;border-block:1px solid var(--line)"><div class="wrap">
+  <h2>طريقة الاستخدام</h2>
+  <p class="sec-lead">ثلاث خطوات: تسحب المود، تنتظره يخلص، وتثبّته.</p>
+  <ol class="steps">
+    <li class="step"><div><span class="num">1</span><h3>اسحب ملف المود</h3>
+      <p>اسحب ملف المود القديم (<b>zip</b> أو <b>rar</b> أو <b>7z</b>) وأفلته على خانة <b>اسحب ملف المود هنا</b>، أو اضغط عليها واختر الملف.</p></div>
+      <div class="ph"><img class="shot" src="img/drop.png" width="836" height="215" alt="خانة اسحب ملف المود هنا"></div></li>
+    <li class="step"><div><span class="num">2</span><h3>انتظر شريط التقدم</h3>
+      <p>شريط <b>التقدم</b> يوريك وين وصل. أول مرة يحمّل البرنامج بيانات اللعبة اللي يحتاجها، فخل النت شغّال، والمرات الجاية تصير أسرع.</p></div>
+      <div class="ph"><img class="shot" src="img/progress.png" width="836" height="509" alt="شريط التقدم أثناء تجهيز بيانات اللعبة"></div></li>
+    <li class="step"><div><span class="num">3</span><h3>اضغط «ثبّت في ~mods»</h3>
+      <p>لما يطلع <b>تم التصليح ✓</b> اضغط <b>ثبّت في ~mods</b>، والبرنامج يركّب المود لك.</p>
+      <div class="tip">يُفضّل تستخدم <b>ثبّت في ~mods</b>، أو <b>استبدل في ~mods</b> إذا كان المود نازل عندك من قبل.</div></div>
+      <div class="ph"><img class="shot" src="img/result.png" width="836" height="509" alt="النتيجة تم التصليح مع الأزرار الثلاثة"></div></li>
+    <li class="step"><div><span class="num">4</span><h3>أكّد التثبيت</h3>
+      <p>تطلع لك نافذة فيها الملفات اللي بتنحط في ~mods. اضغط <b>تثبيت</b>.</p>
+      <div class="tip">سكّر اللعبة قبل التثبيت. لو كانت شغّالة، البرنامج يطلب منك تسكرها وما يغيّر شي.</div></div>
+      <div class="ph"><img class="shot" src="img/confirm.png" width="666" height="469" alt="نافذة تأكيد تثبيت المود في ~mods"></div></li>
+    <li class="step"><div><span class="num">5</span><h3>شغّل اللعبة</h3>
+      <p>لما يطلع <b>تم التثبيت ✓ — شغّل اللعبة</b> خلاص، المود جاهز. وإذا استبدلت نسخة قديمة، البرنامج ما يحذفها، يحفظها في مجلد احتياطي وتقدر ترجعها بزر <b>تراجع</b>.</p></div>
+      <div class="ph"><img class="shot" src="img/installed.png" width="836" height="515" alt="رسالة تم التثبيت شغل اللعبة مع زر تراجع"></div></li>
+  </ol>
+</div></section>
+
+<style>
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:28px}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.note p{margin:8px 0 0;color:var(--mute)}
+</style>
+<section class="band" id="notes"><div class="wrap">
+  <h2>قبل ما تبدأ</h2>
+  <div class="notes">
+    <div class="note"><h3>الجهاز</h3><p>ويندوز، ورام 8 جيجا على الأقل، والأفضل 16 جيجا. وخل مساحة فاضية في القرص عشان بيانات اللعبة.</p></div>
+    <div class="note"><h3>التحديثات</h3><p>إذا نزل إصدار جديد، البرنامج يقول لك ويطلع زر <b>حدّث الآن</b>. وبعض التحديثات إجبارية عشان التصليح يكون على نسخة اللعبة الحالية.</p></div>
+    <div class="note"><h3>مود ما انصلح؟</h3><p>البرنامج يرسل تقرير للمطوّر عشان نصلّحه في تحديث جاي. وتقدر تكتب لنا في <a href="https://github.com/vexa8/ModFixer/issues">صفحة البلاغات على GitHub</a>.</p></div>
+  </div>
+</div></section>
+
+<style>
+.end{text-align:center;border-top:1px solid var(--line)}
+.end img{width:72px;height:72px;margin:0 auto 14px}
+.end p{color:var(--mute);margin:10px 0 22px}
+.foot{margin-top:36px;color:var(--mute);font-size:14px}
+.foot i{color:var(--lav)}
+</style>
+<section class="band end"><div class="wrap">
+  <img src="img/logo.png" alt="">
+  <h2>جاهز تصلّح مودك؟</h2>
+  <p>حمّل البرنامج، ثبّته، واسحب المود.</p>
+  <a class="btn" href="https://github.com/vexa8/ModFixer/releases/latest/download/ModFixer_Setup.exe">⬇ حمّل ModFixer</a>
+  <p class="dlc" hidden>حمّله <b class="dln"></b> شخص</p>
+  <div class="foot">ModFixer <i>By Vexa</i> · برنامج مستقل من معجبين، وما له علاقة رسمية باللعبة أو الشركة المطوّرة.</div>
+</div></section>
+
+<script>
+{
+  // Counts downloads of ModFixer_Setup.exe across all releases (self-updates use the zip, so they are not counted).
+  fetch('https://api.github.com/repos/vexa8/ModFixer/releases?per_page=100')
+    .then(r=>r.ok?r.json():Promise.reject())
+    .then(rel=>{
+      let n=0;
+      for(const r of rel)for(const a of (r.assets||[]))if(a.name==='ModFixer_Setup.exe')n+=a.download_count||0;
+      if(n<1)return;
+      const t=n.toLocaleString('ar-SA');
+      document.querySelectorAll('.dln').forEach(e=>e.textContent=t);
+      document.querySelectorAll('.dlc').forEach(e=>e.hidden=false);
+    }).catch(()=>{});
+}
+</script>
+</body>
+</html>
